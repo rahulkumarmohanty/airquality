@@ -145,6 +145,10 @@ Native integrations include Fused Location, Geocoder, CameraX, WorkManager, Glan
 
 Run JVM unit tests with `./gradlew :app:testDebugUnitTest` (or `.\gradlew.bat :app:testDebugUnitTest`). Existing tests exercise dose calculations, ventilation-window selection, and exposure savings. They do not replace phone/emulator testing of permissions, camera, calendar, or network services.
 
+## Demo video
+
+[Download the phone-compatible AeroNest demo](https://github.com/rahulkumarmohanty/airquality/raw/refs/heads/main/aeronest_demo_phone.mp4) (MP4, H.264 Baseline, 30 fps; approximately 2 minutes and 10.6 MB).
+
 ## Demo video tooling (optional)
 
 `edit_demo.py` is independent of the Android build. It needs Python 3.10+, `ffmpeg` with the `drawtext` filter and `libx264`, `ffprobe`, and a bold sans-serif font.
@@ -155,4 +159,4 @@ Place `WhatsApp Video 2026-11-27 at 4.22.19 PM.mp4` beside the script, then run:
 python3 edit_demo.py
 ```
 
-It creates `aeronest_demo_final.mp4` and removes its temporary clips after success. The source recording and generated videos are intentionally excluded from Git to avoid publishing private recording content. On macOS, Homebrew's `ffmpeg-full` provides `drawtext`; the script checks known Homebrew locations if the FFmpeg on PATH lacks it.
+It creates `aeronest_demo_final.mp4` and removes its temporary clips after success. The raw source recording is not included in this repository to avoid publishing private recording content. Other generated MP4s remain ignored; the edited phone-compatible demo above is explicitly included. On macOS, Homebrew's `ffmpeg-full` provides `drawtext`; the script checks known Homebrew locations if the FFmpeg on PATH lacks it.

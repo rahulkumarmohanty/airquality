@@ -9,6 +9,7 @@ __pycache__/
 *.pyc
 _tmp_clips/
 *.mp4
+!/aeronest_demo_phone.mp4
 *.jks
 *.keystore
 .env
