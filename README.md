@@ -77,7 +77,9 @@ The install command requires a connected, authorized phone or a running emulator
 
 ## Install on a phone without Android Studio
 
-Someone must first build an APK from this source; **APKs are not committed to this repository**.
+[Download AeroNest.apk](https://github.com/rahulkumarmohanty/airquality/releases/download/v1.0.0/AeroNest.apk) from the [v1.0.0 release](https://github.com/rahulkumarmohanty/airquality/releases/tag/v1.0.0). The public APK contains no Gemini API key and uses local heuristic AI responses; live air-quality forecasts still use Open-Meteo when online.
+
+APKs are distributed as release attachments, not committed to the source tree. To build your own:
 
 - Debug build: `app/build/outputs/apk/debug/app-debug.apk`
 - Release build: run `./gradlew :app:assembleRelease` (Windows: `.\gradlew.bat :app:assembleRelease`); output is `app/build/outputs/apk/release/app-release.apk`.
