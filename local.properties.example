@@ -1,0 +1,6 @@
+# Copy to local.properties and set your Android SDK directory.
+sdk.dir=/path/to/Android/sdk
+# Leave blank for local heuristic AI responses; no Gemini account is required.
+GEMINI_API_KEY=
+# Optional model override; availability depends on your Gemini account.
+GEMINI_MODEL=gemini-2.5-flash

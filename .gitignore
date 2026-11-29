@@ -1,0 +1,15 @@
+local.properties
+build/
+.gradle/
+.idea/
+*.iml
+*.apk
+.DS_Store
+__pycache__/
+*.pyc
+_tmp_clips/
+*.mp4
+*.jks
+*.keystore
+.env
+.env.*
